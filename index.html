@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roqibul | Full Stack Developer, Content Creator &amp; Meta Ads Specialist</title>
+    <meta
+      name="description"
+      content="Roqibul - CSE graduate from Daffodil International University, full stack web developer, YouTube Silver Play Button creator, Meta ads specialist and founder of MicroPeaks."
+    />
+    <meta property="og:title" content="Roqibul | Full Stack Developer &amp; Content Creator" />
+    <meta property="og:description" content="Web apps, audience growth and Meta ads that convert." />
+    <meta property="og:image" content="images/profile.webp" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ============ NAVBAR ============ -->
+    <header class="nav" id="nav">
+      <div class="container nav__inner">
+        <a href="#home" class="logo">Roqibul<span>.</span></a>
+
+        <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#creator">Creator</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav__actions">
+          <a href="#contact" class="btn btn--primary btn--sm nav__cta">Hire Me</a>
+          <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="home">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="container hero__inner">
+          <div class="hero__text">
+            <p class="eyebrow"><span class="dot"></span> Available for freelance &amp; full-time work</p>
+            <h1>
+              Hi, I'm <span class="accent">Roqibul</span>.<br />
+              I build web apps, grow audiences &amp; run ads that convert.
+            </h1>
+            <p class="hero__lead">
+              CSE graduate from Daffodil International University. Full stack web developer, YouTube
+              Silver Play Button creator, Meta ads specialist and founder of
+              <a href="https://micropeaks.com" target="_blank" rel="noopener">MicroPeaks</a>.
+            </p>
+            <div class="hero__buttons">
+              <a href="#projects" class="btn btn--primary">View My Work</a>
+              <a href="#contact" class="btn btn--ghost">Let's Talk</a>
+            </div>
+
+            <ul class="stats">
+              <li><strong>100K+</strong><span>YouTube subscribers</span></li>
+              <li><strong>4+</strong><span>Live web projects</span></li>
+              <li><strong>B.Sc.</strong><span>in CSE, DIU</span></li>
+            </ul>
+          </div>
+
+          <div class="hero__visual">
+            <div class="avatar">
+              <img src="images/profile.webp" alt="Portrait of Roqibul" width="420" height="420" />
+            </div>
+            <div class="float-card float-card--top">
+              <span class="float-card__icon float-card__icon--red">▶</span>
+              <div><strong>Silver Play Button</strong><small>100K subscribers</small></div>
+            </div>
+            <div class="float-card float-card--bottom">
+              <span class="float-card__icon">&lt;/&gt;</span>
+              <div><strong>Full Stack Dev</strong><small>React · Next.js · Node</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section" id="about">
+        <div class="container about">
+          <div class="about__img reveal">
+            <img src="images/graduation.webp" alt="Roqibul at the Daffodil International University convocation" loading="lazy" />
+          </div>
+          <div class="about__text reveal">
+            <p class="section__tag">About Me</p>
+            <h2>Developer, creator and entrepreneur in one.</h2>
+            <p>
+              I completed my B.Sc. in Computer Science &amp; Engineering at
+              <strong>Daffodil International University</strong>. Since then I have been building
+              full stack web applications with React, Next.js, Node.js, Express and MongoDB, from
+              authentication and payments to admin dashboards.
+            </p>
+            <p>
+              Alongside development, I grew my YouTube channel past
+              100,000 subscribers and received the YouTube Silver Play Button. I also plan and run
+              Facebook &amp; Instagram ad campaigns with Meta Ads Manager, and I run my own micro-job
+              marketplace, <strong>MicroPeaks</strong>.
+            </p>
+            <p>
+              This mix means I understand both sides of a product: how to build it well, and how to
+              bring real people to it.
+            </p>
+            <ul class="about__facts">
+              <li><span>🎓</span> B.Sc. in CSE, Daffodil International University</li>
+              <li><span>🏆</span> YouTube Silver Play Button (100K+ subscribers)</li>
+              <li><span>🚀</span> Founder, MicroPeaks.com</li>
+              <li><span>📍</span> Bangladesh, open to remote work</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section class="section section--alt" id="skills">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="section__tag">Skills</p>
+            <h2>What I work with</h2>
+            <p>A practical toolkit for building products and getting them in front of people.</p>
+          </div>
+
+          <div class="skills">
+            <article class="skill-card reveal">
+              <div class="skill-card__icon">🎨</div>
+              <h3>Frontend</h3>
+              <ul class="chips">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li><li>React</li>
+                <li>Next.js</li><li>Tailwind CSS</li><li>DaisyUI</li><li>Responsive Design</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon">⚙️</div>
+              <h3>Backend</h3>
+              <ul class="chips">
+                <li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>REST APIs</li>
+                <li>Better Auth</li><li>JWT</li><li>Stripe Payments</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon">📈</div>
+              <h3>Marketing &amp; Content</h3>
+              <ul class="chips">
+                <li>Meta Ads Manager</li><li>Facebook Ads</li><li>Instagram Ads</li>
+                <li>Audience Targeting</li><li>YouTube Growth</li><li>Video Content</li>
+              </ul>
+            </article>
+            <article class="skill-card reveal">
+              <div class="skill-card__icon">🛠️</div>
+              <h3>Tools</h3>
+              <ul class="chips">
+                <li>Git</li><li>GitHub</li><li>VS Code</li><li>Vercel</li>
+                <li>Vite</li><li>ImgBB</li><li>npm</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="section__tag">Projects</p>
+            <h2>Things I've built</h2>
+            <p>Live, deployed applications. Click through to try them or read the code.</p>
+          </div>
+
+          <div class="projects">
+            <article class="project reveal">
+              <a class="project__shot" href="https://studiospace-client-navy-eta.vercel.app" target="_blank" rel="noopener">
+                <img src="images/studiospace.png" alt="StudioSpace home page" loading="lazy" />
+              </a>
+              <div class="project__body">
+                <p class="project__type">Full Stack · Marketplace</p>
+                <h3>StudioSpace</h3>
+                <p>
+                  A peer-to-peer marketplace where creators book photo studios, film stages and
+                  podcast lounges by the hour. Live pricing, double-booking prevention, host listing
+                  management and light/dark themes.
+                </p>
+                <ul class="tags">
+                  <li>Next.js</li><li>Express</li><li>MongoDB</li><li>Better Auth</li><li>JWT</li>
+                </ul>
+                <div class="project__links">
+                  <a href="https://studiospace-client-navy-eta.vercel.app" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Live Site ↗</a>
+                  <a href="https://github.com/Roqibul19/studiospace-client" target="_blank" rel="noopener" class="link">Client</a>
+                  <a href="https://github.com/Roqibul19/studiospace-server" target="_blank" rel="noopener" class="link">Server</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <a class="project__shot" href="https://salonbook-client-teal.vercel.app" target="_blank" rel="noopener">
+                <img src="images/salonbook.png" alt="SalonBook home page" loading="lazy" />
+              </a>
+              <div class="project__body">
+                <p class="project__type">Full Stack · Booking &amp; Payments</p>
+                <h3>SalonBook</h3>
+                <p>
+                  A salon appointment platform with Stripe checkout, booked-slot protection, and
+                  separate customer and admin dashboards for managing services, appointments, users
+                  and payments.
+                </p>
+                <ul class="tags">
+                  <li>Next.js</li><li>Express</li><li>MongoDB</li><li>Stripe</li><li>Better Auth</li>
+                </ul>
+                <div class="project__links">
+                  <a href="https://salonbook-client-teal.vercel.app" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Live Site ↗</a>
+                  <a href="https://github.com/Roqibul19/salonbook-client" target="_blank" rel="noopener" class="link">Client</a>
+                  <a href="https://github.com/Roqibul19/salonbook-server" target="_blank" rel="noopener" class="link">Server</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <a class="project__shot" href="https://bazar-dor-chi-three.vercel.app" target="_blank" rel="noopener">
+                <img src="images/bazar-dor.png" alt="BazarDor home page" loading="lazy" />
+              </a>
+              <div class="project__body">
+                <p class="project__type">Web App · Price Tracker</p>
+                <h3>BazarDor (বাজার দর)</h3>
+                <p>
+                  A Bangla daily market price tracker for essential goods in Bangladesh. A live price
+                  ticker, today's biggest risers and fallers, category sorting and protected detail
+                  pages with division-wise prices.
+                </p>
+                <ul class="tags">
+                  <li>Next.js</li><li>Tailwind CSS</li><li>DaisyUI</li><li>Better Auth</li>
+                </ul>
+                <div class="project__links">
+                  <a href="https://bazar-dor-chi-three.vercel.app" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Live Site ↗</a>
+                  <a href="https://github.com/Roqibul19/bazar-dor" target="_blank" rel="noopener" class="link">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <a class="project__shot" href="https://dev-stack-mu-snowy.vercel.app" target="_blank" rel="noopener">
+                <img src="images/dev-stack.png" alt="Dev Stack home page" loading="lazy" />
+              </a>
+              <div class="project__body">
+                <p class="project__type">Frontend · React</p>
+                <h3>Dev Stack</h3>
+                <p>
+                  An interactive stack builder: explore 12 technologies loaded from JSON, add them to
+                  your personal stack, prevent duplicates and get toast feedback for every action.
+                </p>
+                <ul class="tags">
+                  <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>React-Toastify</li>
+                </ul>
+                <div class="project__links">
+                  <a href="https://dev-stack-mu-snowy.vercel.app" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Live Site ↗</a>
+                  <a href="https://github.com/Roqibul19/dev-stack" target="_blank" rel="noopener" class="link">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="center reveal">
+            <a href="https://github.com/Roqibul19" target="_blank" rel="noopener" class="btn btn--ghost">See more on GitHub ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CREATOR + BUSINESS ============ -->
+      <section class="section section--alt" id="creator">
+        <div class="container creator">
+          <div class="creator__text reveal">
+            <p class="section__tag">Content Creator</p>
+            <h2>100,000+ subscribers and a Silver Play Button.</h2>
+            <p>
+              I built my YouTube channel from zero to more than 100,000
+              subscribers, and YouTube recognised it with the Silver Creator Award.
+            </p>
+            <p>
+              Growing a channel taught me how audiences think: what makes people click, watch and
+              come back. I bring that same thinking to every website and ad campaign I work on.
+            </p>
+            <div class="award">
+              <span class="award__icon">▶</span>
+              <div>
+                <strong>YouTube Silver Creator Award</strong>
+                <small>Awarded for passing 100,000 subscribers</small>
+              </div>
+            </div>
+          </div>
+          <div class="creator__img reveal">
+            <img src="images/silver-play-button.jpg" alt="Roqibul holding the YouTube Silver Play Button" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="venture reveal" id="business">
+            <div class="venture__badge">Founder</div>
+            <div class="venture__content">
+              <h3>MicroPeaks.com</h3>
+              <p>
+                My own micro-job marketplace, where people find and complete small online jobs and
+                businesses get tasks done quickly. I run the platform, its growth and its marketing.
+              </p>
+            </div>
+            <a href="https://micropeaks.com" target="_blank" rel="noopener" class="btn btn--primary">Visit MicroPeaks ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICES ============ -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="section__tag">Services</p>
+            <h2>How I can help you</h2>
+            <p>From the first line of code to the first paying customer.</p>
+          </div>
+
+          <div class="services">
+            <article class="service reveal">
+              <div class="service__num">01</div>
+              <h3>Full Stack Web Development</h3>
+              <p>
+                Fast, responsive websites and web apps with React and Next.js on the front and Node,
+                Express and MongoDB behind them, including login, dashboards and online payments.
+              </p>
+            </article>
+            <article class="service reveal">
+              <div class="service__num">02</div>
+              <h3>Facebook &amp; Meta Ads Campaigns</h3>
+              <p>
+                Campaign planning, audience targeting, ad creatives and ongoing optimisation in Meta
+                Ads Manager, so your budget reaches the people most likely to buy.
+              </p>
+            </article>
+            <article class="service reveal">
+              <div class="service__num">03</div>
+              <h3>Content &amp; Channel Growth</h3>
+              <p>
+                Practical advice on YouTube and social content, drawn from growing my own channel
+                past 100K subscribers: topics, consistency and building a loyal audience.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section section--alt" id="contact">
+        <div class="container contact">
+          <div class="contact__info reveal">
+            <p class="section__tag">Contact</p>
+            <h2>Have a project in mind? Let's talk.</h2>
+            <p>
+              Need a website, a web app or an ad campaign? Send me a message and I'll get back to you
+              soon.
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <span class="contact__icon">✉</span>
+                <div><small>Email</small><a href="mailto:roqibul192@gmail.com">roqibul192@gmail.com</a></div>
+              </li>
+              <li>
+                <span class="contact__icon">☎</span>
+                <div><small>Phone</small><a href="tel:+8801610257116">+880 1610-257116</a></div>
+              </li>
+              <li>
+                <span class="contact__icon">💬</span>
+                <div><small>WhatsApp</small><a href="https://wa.me/8801610257116" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+              </li>
+              <li>
+                <span class="contact__icon">⌘</span>
+                <div><small>GitHub</small><a href="https://github.com/Roqibul19" target="_blank" rel="noopener">github.com/Roqibul19</a></div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" required />
+            </div>
+            <div class="field">
+              <label for="email">Your email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="field">
+              <label for="subject">What do you need?</label>
+              <select id="subject" name="subject">
+                <option>Website / Web App</option>
+                <option>Meta Ads Campaign</option>
+                <option>Content &amp; Channel Growth</option>
+                <option>Job Opportunity</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me a little about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="form__note">This opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a href="#home" class="logo">Roqibul<span>.</span></a>
+        <p>&copy; <span id="year"></span> Roqibul. All rights reserved.</p>
+        <div class="footer__links">
+          <a href="https://github.com/Roqibul19" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://micropeaks.com" target="_blank" rel="noopener">MicroPeaks</a>
+          <a href="mailto:roqibul192@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
